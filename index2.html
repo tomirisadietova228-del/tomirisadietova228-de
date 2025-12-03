@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Про котов </title>
+  <style>
+    body{font-family:Arial, sans-serif; margin:0; padding:0; background:#f5f5f5;}
+    header{text-align:center; background:#ffe5e5; padding:20px;}
+    h1{margin:0;}
+    .container{max-width:900px; margin:20px auto; padding:0 16px;}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;}
+    .card{background:white; padding:12px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);} 
+    .card img{width:100%; border-radius:8px; height:160px; object-fit:cover;}
+    footer{text-align:center; padding:15px; color:#777; margin-top:20px;}
+    .btn{padding:8px 12px; background:#ff6b6b; border:none; color:white; border-radius:6px; cursor:pointer;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Мир котиков 🐱</h1>
+</header>
+
+<div class="container">
+
+  <h2>Галерея котов</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://placekitten.com/400/300" alt="Кот 1">
+      <h3>Сиамский кот</h3>
+      <p>Красивый и очень умный кот с голубыми глазами.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://placekitten.com/401/300" alt="Кот 2">
+      <h3>Британец</h3>
+      <p>Спокойный и пушистый кот, отлично подходит для дома.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://placekitten.com/402/300" alt="Кот 3">
+      <h3>Мейн-кун</h3>
+      <p>Один из самых крупных и добрых домашних котов.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://placekitten.com/403/300" alt="Кот 4">
+      <h3>Обычный домашний кот</h3>
+      <p>Коты, которых мы видим каждый день, тоже самые лучшие.</p>
+    </div>
+
+  </div>
+
+  <h2>Факты о котах</h2>
+  <div class="grid">
+    <div class="card"><h3>Факт 1</h3><p>Коты могут спать до 16 часов в сутки.</p></div>
+    <div class="card"><h3>Факт 2</h3><p>Кошачьи усы помогают им ориентироваться в пространстве.</p></div>
+    <div class="card"><h3>Факт 3</h3><p>Коты любят высокие места — это инстинкт охотника.</p></div>
+  </div>
+
+  <h2>Контакты</h2>
+  <div class="card">
+    <p>Пример формы обратной связи:</p>
+    <form onsubmit="event.preventDefault(); alert('Спасибо за сообщение!');">
+      <input placeholder="Адиетова Тамирис" style="width:100%; padding:8px; margin-bottom:8px;" />
+      <textarea placeholder="Сообщение" style="width:100%; height:80px; padding:8px;"></textarea>
+      <button class="btn">Отправить</button>
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 — Сайт про котиков
+</footer>
+
+</body>
+</html>
